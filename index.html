@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clipper font demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="preload"
+      href="clipper2.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
+    />
+  </head>
+  <body>
+    <div class="wrap lowercase">
+      <header class="hero">
+        <h1 class="clipper">clipper</h1>
+        <p>lowercase-only font demo</p>
+      </header>
+
+      <section class="play">
+        <h2>try it</h2>
+        <input
+          class="clipper s-32"
+          type="text"
+          placeholder="sample input"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="enter text"
+        />
+        <div class="hint">supported: abcdefghijklmnoprstuvz</div>
+      </section>
+
+      <section class="grid">
+        <div class="cell">
+          <div class="label">96px</div>
+          <p class="sample s-96 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-96 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">72px</div>
+          <p class="sample s-72 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-72 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">48px</div>
+          <p class="sample s-48 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-48 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">32px</div>
+          <p class="sample s-32 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-32 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">24px</div>
+          <p class="sample s-24 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-24 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">20px</div>
+          <p class="sample s-20 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-20 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+        <div class="cell">
+          <div class="label">16px</div>
+          <p class="sample s-16 clipper">
+            lorem ipsum dolor sit amet consectetur adipiscing elit
+          </p>
+          <p class="sample s-16 clipper">abcde fghij klmno prstu vz</p>
+        </div>
+      </section>
+
+      <section class="paragraphs">
+        <h2>paragraph</h2>
+        <p class="clipper s-20">
+          this is a simple paragraph to preview the overall text color and
+          rhythm using the clipper font. feel free to edit this text.
+        </p>
+      </section>
+    </div>
+  </body>
+</html>
